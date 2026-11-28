@@ -121,8 +121,8 @@ My background in **electrical engineering** shapes how I approach systems and so
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/christmas/beyond-themed-still.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/beyond-dark.gif">
-  <img src="assets/christmas/beyond-light.gif" alt="Badminton and conversations about software, design, and useful tools." width="720">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/beyond-dark.gif?v=2">
+  <img src="assets/christmas/beyond-light.gif?v=2" alt="Badminton and conversations about software, design, and useful tools." width="720">
 </picture>
 
 <picture>
@@ -132,24 +132,11 @@ My background in **electrical engineering** shapes how I approach systems and so
 
 ## 💬 Let’s connect <img src="assets/christmas/heading-bells.svg" alt="" width="96">
 
-<a href="https://www.czsteven.com/">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/contact-portfolio.svg">
-  <img src="assets/christmas/contact-portfolio-light.svg" alt="Portfolio — czsteven.com" width="120">
-</picture>
-</a>
-<a href="https://www.linkedin.com/in/chenzeng91/">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/contact-linkedin.svg">
-  <img src="assets/christmas/contact-linkedin-light.svg" alt="Steven Zeng on LinkedIn" width="120">
-</picture>
-</a>
-<a href="mailto:zengks@outlook.com">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/contact-email.svg">
-  <img src="assets/christmas/contact-email-light.svg" alt="Email Steven Zeng at zengks@outlook.com" width="120">
-</picture>
-</a>
+<p>
+  <a href="https://www.czsteven.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/christmas/contact-portfolio.svg"><img src="assets/christmas/contact-portfolio-light.svg" alt="Portfolio — czsteven.com" width="120"></picture></a>
+  <a href="https://www.linkedin.com/in/chenzeng91/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/christmas/contact-linkedin.svg"><img src="assets/christmas/contact-linkedin-light.svg" alt="Steven Zeng on LinkedIn" width="120"></picture></a>
+  <a href="mailto:zengks@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/christmas/contact-email.svg"><img src="assets/christmas/contact-email-light.svg" alt="Email Steven Zeng at zengks@outlook.com" width="120"></picture></a>
+</p>
 
 <p align="center">
   <img src="assets/christmas/garland.svg" alt="" width="430">
