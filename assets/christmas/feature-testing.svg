@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="128" viewBox="0 0 360 128" role="img" aria-labelledby="title"><title id="title">Testing: Automated and visual regression tests across light and dark themes.</title><defs>
+      <linearGradient id="winter-card" x2="100%" y2="24%">
+        <stop stop-color="#151f30"/><stop offset=".54" stop-color="#151f30"/><stop offset="1" stop-color="#2b3d55"/>
+      </linearGradient>
+    </defs><rect x=".6" y=".6" width="358.8" height="127" rx="14" fill="url(#winter-card)" stroke="#3b4a5b"/><rect x="0" y="23" width="3" height="35" rx="1.5" fill="#c7e3f7"/><g font-family="Arial,Helvetica,sans-serif"><text x="20" y="27" fill="#c7e3f7" font-size="10" font-weight="700" letter-spacing="1.4">03 / REFINE</text><text x="20" y="55" fill="#E7EDF7" font-size="18" font-weight="700">Testing</text><text x="20" y="82" fill="#9CAEC8" font-size="12.5">Automated and visual regression tests</text><text x="20" y="101" fill="#9CAEC8" font-size="12.5">across light and dark themes.</text></g>
+
+      <g opacity=".85"><path d="M0 -3.1Q.5 -.5 3.1 0Q.5 .5 0 3.1Q-.5 .5 -3.1 0Q-.5 -.5 0 -3.1Z" transform="translate(278 32)" fill="#c7e3f7"/><path d="M0 -4.2Q.5 -.5 4.2 0Q.5 .5 0 4.2Q-.5 .5 -4.2 0Q-.5 -.5 0 -4.2Z" transform="translate(343 38)" fill="#c7e3f7"/><path d="M0 -2.7Q.5 -.5 2.7 0Q.5 .5 0 2.7Q-.5 .5 -2.7 0Q-.5 -.5 0 -2.7Z" transform="translate(271 86)" fill="#c7e3f7"/><path d="M0 -2.5Q.5 -.5 2.5 0Q.5 .5 0 2.5Q-.5 .5 -2.5 0Q-.5 -.5 0 -2.5Z" transform="translate(340 85)" fill="#c7e3f7"/></g>
+      <g fill="#cae0f1" opacity=".47"><circle cx="281" cy="47" r="1.07"/><circle cx="333" cy="25" r="1.25"/><circle cx="350" cy="61" r="1.16"/><circle cx="286" cy="103" r="1.23"/><circle cx="330" cy="106" r="1.45"/><circle cx="349" cy="99" r=".82"/><circle cx="264" cy="105" r=".82"/></g>
+      <g transform="translate(278 28) scale(2.5)"><path transform="translate(12 12) scale(9.5)"
+        d="M0 -1V1M-.866 -.5L.866 .5M-.866 .5L.866 -.5
+        M-.21 -.73 0 -.52 .21 -.73M-.21 .73 0 .52 .21 .73
+        M-.74 -.17 -.45 -.26 -.52 -.55M.74 .17 .45 .26 .52 .55
+        M-.74 .17 -.45 .26 -.52 .55M.74 -.17 .45 -.26 .52 -.55"
+        fill="none" stroke="#cae0f1" stroke-width=".115" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="28" viewBox="0 0 96 28">
+      <defs><linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="38" x2="94" y1="14" y2="14">
+        <stop stop-color="#b88a4f"/><stop offset="1" stop-color="#b88a4f" stop-opacity="0"/>
+      </linearGradient></defs>
+      <g transform="translate(5 2.3)"><path transform="translate(12 12) scale(9)"
+        d="M0 -1V1M-.866 -.5L.866 .5M-.866 .5L.866 -.5
+        M-.21 -.73 0 -.52 .21 -.73M-.21 .73 0 .52 .21 .73
+        M-.74 -.17 -.45 -.26 -.52 -.55M.74 .17 .45 .26 .52 .55
+        M-.74 .17 -.45 .26 -.52 .55M.74 -.17 .45 -.26 .52 -.55"
+        fill="none" stroke="#7596af" stroke-width=".115" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <path d="M0 -2.05Q.5 -.5 2.05 0Q.5 .5 0 2.05Q-.5 .5 -2.05 0Q-.5 -.5 0 -2.05Z" transform="translate(30 6)" fill="#f4c573"/><path d="M0 -1.65Q.5 -.5 1.65 0Q.5 .5 0 1.65Q-.5 .5 -1.65 0Q-.5 -.5 0 -1.65Z" transform="translate(3 23)" fill="#f4c573"/>
+      <path d="M38 14h56" stroke="url(#rule)" stroke-width="1"/>
+    </svg>

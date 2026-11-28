@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="86" viewBox="0 0 70 86" role="img" aria-labelledby="title"><title id="title">Vitest</title><polygon points="35,3 58,16 58,43 35,56 12,43 12,16" fill="#142135" stroke="#A3CC50" stroke-width="1.1"/><polygon points="35,3 58,16 58,43 35,56 12,43 12,16" fill="#A3CC50" fill-opacity=".07"/><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#A3CC50" x="23" y="17" width="24" height="24"><title fill="#A3CC50">Vitest</title><path d="M11.545 23.3a.613.613 0 0 1-.895.197L.252 15.936A.61.61 0 0 1 0 15.439V6.325c0-.502.569-.792.975-.497l6.358 4.624c.594.433 1.432.25 1.793-.39L14.393.7a.62.62 0 0 1 .535-.314h8.455a.613.613 0 0 1 .537.916z" fill="#A3CC50" /></svg>
+  <text x="35" y="75" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#1C293D">Vitest</text><g transform="translate(51 1) scale(0.49)">
+      <path d="M12 0v3.3" stroke="#9a641e" stroke-width="1.15" stroke-linecap="round"/>
+      <path d="M9.2 4.2h5.6v3.5H9.2z" fill="#f4c573" stroke="#9a641e" stroke-width=".6"/>
+      <path d="M12 6.5c5.2 0 8.6 3.5 8.6 7.8a8.6 8.6 0 0 1-17.2 0c0-4.3 3.4-7.8 8.6-7.8Z" fill="#56a17e" stroke="#962b43" stroke-width=".8"/>
+      <path d="M4.2 12.8c4.8 3.9 10.8 4.3 15.3-.1M4 15.3c5 4 10.9 4.4 15.8-.1" fill="none" stroke="#ffeaaf" stroke-width=".55" opacity=".85"/>
+      <path d="M7.3 12a4.5 4.5 0 0 1 2.5-2.7" fill="none" stroke="#fff4df" stroke-width=".85" stroke-linecap="round" opacity=".82"/>
+    </g></svg>
