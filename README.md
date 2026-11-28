@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/christmas/banner-themed-still.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/banner.gif?v=2">
-  <img src="assets/christmas/banner-light.gif?v=2" alt="Steven Zeng — Full-stack developer in Vancouver, BC" width="1200">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/banner.gif?v=3">
+  <img src="assets/christmas/banner-light.gif?v=3" alt="Steven Zeng — Full-stack developer in Greater Vancouver, BC, Canada" width="1200">
 </picture>
 
 ## 👋 About me <img src="assets/christmas/heading-holly.svg" alt="" width="96">
 
-I’m **Steven Zeng**, a full-stack developer based in Vancouver, BC. At **BCIT**, I build web tools for teaching and learning.
+I’m **Steven Zeng**, a full-stack developer based in Greater Vancouver, BC, Canada. At **BCIT**, I build web tools for teaching and learning.
 
 I work with **React, TypeScript, Next.js, and Python/FastAPI**, with an interest in UI/UX, reusable components, and accessible design.
 

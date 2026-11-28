@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">Steven Zeng — Full-stack developer in Vancouver, BC</title>
+  <title id="title">Steven Zeng — Full-stack developer in Greater Vancouver, BC, Canada</title>
   <desc id="desc">A midnight blue banner with mint, violet, and coral accents. A circuit-inspired illustration connects interface, API, and database layers.</desc>
   <defs>
     <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c30"/><stop offset="1" stop-color="#0c1220"/></linearGradient>
@@ -16,7 +16,7 @@
     <text x="49" y="190" fill="#c6d1e3" font-size="23">Full-stack developer</text>
     <text x="49" y="225" fill="#91a2be" font-size="19">Thoughtful interfaces. Useful software.</text>
     <path d="M49 268h58" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
-    <text x="49" y="303" fill="#9eacc4" font-size="14" letter-spacing="1.5">VANCOUVER, BC</text>
+    <text x="49" y="303" fill="#9eacc4" font-size="14" letter-spacing="1.5">GREATER VANCOUVER, BC, CANADA</text>
     <text x="383" y="303" fill="#9eacc4" font-size="14" letter-spacing="1.5">ENGINEERING × CREATIVITY</text>
     <g fill="none" stroke-linecap="round" stroke-linejoin="round">
       <path d="M735 92h-25v130h43M924 85h66v73h56M919 249h93v-30h51" stroke="#364663" stroke-width="1.5"/>
