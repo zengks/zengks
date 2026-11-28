@@ -1,6 +1,7 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/christmas/banner-still.svg">
-  <img src="assets/christmas/banner.gif" alt="Steven Zeng — Full-stack developer in Vancouver, BC" width="1200">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/christmas/banner-themed-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/banner.gif">
+  <img src="assets/christmas/banner-light.gif" alt="Steven Zeng — Full-stack developer in Vancouver, BC" width="1200">
 </picture>
 
 ## 👋 About me <img src="assets/christmas/heading-holly.svg" alt="" width="96">
@@ -9,32 +10,33 @@ I’m **Steven Zeng**, a full-stack developer based in Vancouver, BC. At **BCIT*
 
 I work with **React, TypeScript, Next.js, and Python/FastAPI**, with an interest in UI/UX, reusable components, and accessible design.
 
-I use AI tools regularly in both my work and personal projects, exploring practical ways to turn ideas into useful applications.
-
-### AI tools I use <img src="assets/christmas/heading-ornament.svg" alt="" width="96">
+I also use AI tools in my work and personal projects to explore ideas and build useful applications.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/ai-claude.svg">
-  <img src="assets/christmas/ai-claude-light.svg" alt="Claude" width="80">
+  <img src="assets/christmas/ai-claude-light.svg" alt="Claude" width="97">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/ai-claude-code.svg">
-  <img src="assets/christmas/ai-claude-code-light.svg" alt="Claude Code" width="80">
+  <img src="assets/christmas/ai-claude-code-light.svg" alt="Claude Code" width="132">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/ai-gemini.svg">
-  <img src="assets/christmas/ai-gemini-light.svg" alt="Gemini" width="80">
+  <img src="assets/christmas/ai-gemini-light.svg" alt="Gemini" width="101">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/ai-chatgpt.svg">
-  <img src="assets/christmas/ai-chatgpt-light.svg" alt="ChatGPT" width="80">
+  <img src="assets/christmas/ai-chatgpt-light.svg" alt="ChatGPT" width="109">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/ai-codex.svg">
-  <img src="assets/christmas/ai-codex-light.svg" alt="Codex" width="80">
+  <img src="assets/christmas/ai-codex-light.svg" alt="Codex" width="95">
 </picture>
 
-<img src="assets/christmas/divider.svg" alt="">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/divider.svg">
+  <img src="assets/christmas/divider-light.svg" alt="">
+</picture>
 
 ## ⚡ What I bring <img src="assets/christmas/heading-gift.svg" alt="" width="96">
 
@@ -58,7 +60,10 @@ I use AI tools regularly in both my work and personal projects, exploring practi
 
 My background in **electrical engineering** shapes how I approach systems and solve problems.
 
-<img src="assets/christmas/divider.svg" alt="">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/divider.svg">
+  <img src="assets/christmas/divider-light.svg" alt="">
+</picture>
 
 ## 🧩 My toolkit <img src="assets/christmas/heading-tree.svg" alt="" width="96">
 
@@ -107,18 +112,23 @@ My background in **electrical engineering** shapes how I approach systems and so
   <img src="assets/christmas/skill-git-light.svg" alt="Git" width="70">
 </picture>
 
-<img src="assets/christmas/divider.svg" alt="">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/divider.svg">
+  <img src="assets/christmas/divider-light.svg" alt="">
+</picture>
 
 ## 🏸 Beyond code <img src="assets/christmas/heading-snowflake.svg" alt="" width="96">
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/christmas/beyond-dark-still.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/christmas/beyond-light-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/christmas/beyond-themed-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/beyond-dark.gif">
   <img src="assets/christmas/beyond-light.gif" alt="Badminton and conversations about software, design, and useful tools." width="720">
 </picture>
 
-<img src="assets/christmas/divider.svg" alt="">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/divider.svg">
+  <img src="assets/christmas/divider-light.svg" alt="">
+</picture>
 
 ## 💬 Let’s connect <img src="assets/christmas/heading-bells.svg" alt="" width="96">
 
