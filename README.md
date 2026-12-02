@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/new-year-2027/banner-themed-still.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/new-year-2027/banner.gif">
-  <img src="assets/new-year-2027/banner-light.gif" alt="Steven Zeng — Full-stack developer in Greater Vancouver, BC, Canada. Happy New Year 2027." width="1200">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/new-year-2027/banner-finale-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/new-year-2027/banner-finale.gif">
+  <img src="assets/new-year-2027/banner-finale-light.gif" alt="Steven Zeng — Full-stack developer in Greater Vancouver, BC, Canada. Happy New Year 2027." width="1200">
 </picture>
 
 ## 👋 About me <img src="assets/new-year-2027/heading-about.svg" alt="" width="96">
@@ -34,8 +34,9 @@ I also use AI tools in my work and personal projects to explore ideas and build 
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/new-year-2027/divider.svg">
-  <img src="assets/new-year-2027/divider-light.svg" alt="">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/new-year-2027/divider-finale-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/new-year-2027/divider-finale-dark.gif">
+  <img src="assets/new-year-2027/divider-finale-light.gif" alt="">
 </picture>
 
 ## ⚡ What I bring <img src="assets/new-year-2027/heading-skills.svg" alt="" width="96">
@@ -61,8 +62,9 @@ I also use AI tools in my work and personal projects to explore ideas and build 
 My background in **electrical engineering** shapes how I approach systems and solve problems.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/new-year-2027/divider.svg">
-  <img src="assets/new-year-2027/divider-light.svg" alt="">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/new-year-2027/divider-finale-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/new-year-2027/divider-finale-dark.gif">
+  <img src="assets/new-year-2027/divider-finale-light.gif" alt="">
 </picture>
 
 ## 🧩 My toolkit <img src="assets/new-year-2027/heading-toolkit.svg" alt="" width="96">
@@ -113,21 +115,23 @@ My background in **electrical engineering** shapes how I approach systems and so
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/new-year-2027/divider.svg">
-  <img src="assets/new-year-2027/divider-light.svg" alt="">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/new-year-2027/divider-finale-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/new-year-2027/divider-finale-dark.gif">
+  <img src="assets/new-year-2027/divider-finale-light.gif" alt="">
 </picture>
 
 ## 🏸 Beyond code <img src="assets/new-year-2027/heading-beyond.svg" alt="" width="96">
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/new-year-2027/beyond-themed-still.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/new-year-2027/beyond-dark.gif">
-  <img src="assets/new-year-2027/beyond-light.gif" alt="Badminton and conversations about software, design, and useful tools." width="720">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/new-year-2027/beyond-finale-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/new-year-2027/beyond-finale-dark.gif">
+  <img src="assets/new-year-2027/beyond-finale-light.gif" alt="Badminton and conversations about software, design, and useful tools." width="720">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/new-year-2027/divider.svg">
-  <img src="assets/new-year-2027/divider-light.svg" alt="">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/new-year-2027/divider-finale-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/new-year-2027/divider-finale-dark.gif">
+  <img src="assets/new-year-2027/divider-finale-light.gif" alt="">
 </picture>
 
 ## 💬 Let’s connect <img src="assets/new-year-2027/heading-contact.svg" alt="" width="96">
