@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="28" viewBox="0 0 96 28">
+      <defs><linearGradient id="trail" gradientUnits="userSpaceOnUse" x1="38" x2="94" y1="14" y2="14"><stop stop-color="#b88a4f"/><stop offset="1" stop-color="#b88a4f" stop-opacity="0"/></linearGradient></defs>
+      <path transform="translate(17 14) scale(10)" d="M0 -1Q.18 -.18 1 0Q.18 .18 0 1Q-.18 .18 -1 0Q-.18 -.18 0 -1Z" fill="#bc843d" opacity="1"/><path transform="translate(6 21) scale(3)" d="M0 -1Q.18 -.18 1 0Q.18 .18 0 1Q-.18 .18 -1 0Q-.18 -.18 0 -1Z" fill="#8f80d0" opacity="1"/><path transform="translate(31 20) scale(2.3)" d="M0 -1Q.18 -.18 1 0Q.18 .18 0 1Q-.18 .18 -1 0Q-.18 -.18 0 -1Z" fill="#b88a4f" opacity="1"/><path d="M38 14h56" stroke="url(#trail)"/>
+    </svg>
