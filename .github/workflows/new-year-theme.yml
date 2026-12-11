@@ -1,0 +1,39 @@
+name: Switch to New Year theme
+
+on:
+  schedule:
+    # 05:00 UTC Jan 1 = 9 PM Dec 31 in Vancouver. GitHub may start scheduled runs late.
+    - cron: "0 5 1 1 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Only run for New Year 2027
+        if: github.event_name == 'schedule'
+        run: |
+          if [ "$(date -u +%Y)" != "2027" ]; then
+            echo "Not 2027; nothing to do."
+            echo "SKIP=1" >> "$GITHUB_ENV"
+          fi
+
+      - uses: actions/checkout@v4
+        if: env.SKIP != '1'
+        with:
+          fetch-depth: 0
+
+      - name: Merge preview/new-year-2027 into main
+        if: env.SKIP != '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git merge-base --is-ancestor origin/preview/new-year-2027 HEAD; then
+            echo "New Year theme is already on main."
+            exit 0
+          fi
+          git merge --no-edit origin/preview/new-year-2027
+          git push origin HEAD:main
