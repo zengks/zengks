@@ -6,11 +6,13 @@
 
 ## 👋 About me <img src="assets/christmas/heading-holly.svg" alt="" width="96">
 
-I’m **Steven Zeng**, a full-stack developer based in Greater Vancouver, BC, Canada. At **BCIT**, I build web tools for teaching and learning.
+I’m **Steven Zeng**, a full-stack developer based in Greater Vancouver, BC, Canada. At **BCIT**, I build web tools that instructors and students use for teaching and learning, some of them open source.
+
+Outside work, I design and build my own products, from web and mobile apps to business tools and games. You can find them on [my portfolio](https://www.czsteven.com/#projects).
 
 I work with **React, TypeScript, Next.js, and Python/FastAPI**, with an interest in UI/UX, reusable components, and accessible design.
 
-I also use AI tools in my work and personal projects to explore ideas and build useful applications.
+I use AI coding agents every day, at work and in my own projects, to explore ideas and build useful applications.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/ai-claude.svg">
@@ -112,6 +114,8 @@ My background in **electrical engineering** shapes how I approach systems and so
   <img src="assets/christmas/skill-git-light.svg" alt="Git" width="70">
 </picture>
 
+Also in regular use: **React Native** with **Expo**, **Supabase**, **Tailwind CSS**, **Node.js**, and **Godot**.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/christmas/divider.svg">
   <img src="assets/christmas/divider-light.svg" alt="">
@@ -132,9 +136,12 @@ My background in **electrical engineering** shapes how I approach systems and so
 
 ## 💬 Let’s connect <img src="assets/christmas/heading-bells.svg" alt="" width="96">
 
+I’m open to select freelance projects: new websites, internal tools, and improvements to existing web apps.
+
 <p>
   <a href="https://www.czsteven.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/christmas/contact-portfolio.svg"><img src="assets/christmas/contact-portfolio-light.svg" alt="Portfolio — czsteven.com" width="120"></picture></a>
   <a href="https://www.linkedin.com/in/chenzeng91/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/christmas/contact-linkedin.svg"><img src="assets/christmas/contact-linkedin-light.svg" alt="Steven Zeng on LinkedIn" width="120"></picture></a>
+  <a href="https://x.com/Quartzfeather"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/christmas/contact-x.svg"><img src="assets/christmas/contact-x-light.svg" alt="Steven Zeng on X" width="120"></picture></a>
   <a href="mailto:zengks@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/christmas/contact-email.svg"><img src="assets/christmas/contact-email-light.svg" alt="Email Steven Zeng at zengks@outlook.com" width="120"></picture></a>
 </p>
 
